@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      .attribute input[type]{
+        background-color: red;
+      }
+
+
+      a[href ^="https"]{
+        background-color: blue;
+        color: aliceblue;
+      }
+
+      .end a[href $=".com/"]{
+        background-color: brown;
+        color: aliceblue;
+      }
+
+      .conyains a[href *="www"]{
+        background-color: violet;
+        color: aliceblue;
+      }
+
+      button{
+        background-color: blue;
+        color: aliceblue;
+      }
+
+      button:hover{
+        background-color: red;
+        color: aliceblue;
+      }
+
+      
+      button:active{
+        background-color: green;
+        color: aliceblue;
+      }
+
+      .focus input:focus{
+        border: 3px solid green;
+        outline: 0px;
+      }
+
+      .first-child li:first-child{
+        color: blue;
+      }
+
+      .last-child li:last-child{
+        color: blue;
+      }
+
+      .nth-child li:nth-child(5){
+        color: blue;
+      }
+
+      .even-odd li:nth-child(even){
+        color: blue;
+      }
+
+      .even-odd li:nth-child(odd){
+        color: red;
+      }
+
+      .nth-of-type p:nth-of-type(2){
+        color: red;
+      }
+
+      .checked input[type]:checked{
+        accent-color: green;
+      }
+
+      .disable-enable input:enable{
+        background-color: green;
+        color: aliceblue;
+      }
+
+      .disable-enable input:disable{
+        background-color: gray;
+        color: aliceblue;
+      }
+
+      .required-optional input:required{
+        border: 3px solid green;
+      }
+
+      .required-optional input:optional{
+        border: 3px solid blue;
+      }
+
+      div:empty{
+        background-color: yellow;
+        height: 20px;
+      }
+
+      p:not(.special){
+        color: blue;
+      }
+
+      div :is(h1,h2,p){
+        color: red;
+      }
+    </style>
+</head>
+<body>
+    <h2>Attribute</h2>
+    <div class="attribute">
+    <input type="text">
+    <input type="password">
+    <input type="email">
+    </div>
+
+    <hr>
+
+    <h2>Starts with</h2>
+    <a href="https://www.google.com/">Google</a>
+    <a href="https://www.flipkart.com/">Filpkart</a>
+
+    <hr>
+
+    <h2>Ends with</h2>
+    <div class="end">
+        <a href="https://www.google.com/">Google</a>
+        <a href="https://www.flipkart.com/">Filpkart</a>
+    </div>
+
+    <hr>
+
+    <h2>Contains</h2>
+    <div class="contains">
+        <a href="https://www.google.com/">Google</a>
+        <a href="https://www.flipkart.com/">Filpkart</a>
+    </div>
+
+    <hr>
+
+    <h2>Hover | Active </h2>
+    <button>Submit</button>
+
+    <hr>
+
+    <h2>Focus</h2>
+    <div class="focus">
+        <input type="text">
+    </div>
+
+    <hr>
+
+    <h2>First Child</h2>
+    <div class="first-child">
+    <ul>
+        <li>item 1</li>
+        <li>item 2</li>
+        <li>item 3</li>
+        <li>item 4</li>
+        <li>item 5</li>
+        <li>item 6</li>
+        <li>item 7</li>
+        <li>item 8</li>
+        <li>item 9</li>
+        <li>item 10</li>
+    </ul>
+    </div>
+
+    <hr>
+
+    <h2>Last Child</h2>
+    <div class="last-child">
+        <ul>
+        <li>item 1</li>
+        <li>item 2</li>
+        <li>item 3</li>
+        <li>item 4</li>
+        <li>item 5</li>
+        <li>item 6</li>
+        <li>item 7</li>
+        <li>item 8</li>
+        <li>item 9</li>
+        <li>item 10</li>
+    </ul>
+    </div>
+
+    <hr>
+
+    <h2>nth child</h2>
+    <div class="nth-child">
+        <ul>
+        <li>item 1</li>
+        <li>item 2</li>
+        <li>item 3</li>
+        <li>item 4</li>
+        <li>item 5</li>
+        <li>item 6</li>
+        <li>item 7</li>
+        <li>item 8</li>
+        <li>item 9</li>
+        <li>item 10</li>
+    </ul>
+    </div>
+
+    <hr>
+
+    <h2>Even and Odd</h2>
+    <div class="even-odd">
+        <ul>
+        <li>item 1</li>
+        <li>item 2</li>
+        <li>item 3</li>
+        <li>item 4</li>
+        <li>item 5</li>
+        <li>item 6</li>
+        <li>item 7</li>
+        <li>item 8</li>
+        <li>item 9</li>
+        <li>item 10</li>
+    </ul>
+    </div>
+
+    <hr>
+
+    <h2>nth-of-type</h2>
+    <div class="nth-of-type">
+        <h3>heading 1</h3>
+        <p>paragraph 1</p>
+        <h3>heading 2</h3>
+        <p>paragraph 2</p>
+        <p>paragraph 3</p>
+    </div>
+
+    <hr>
+
+    <h2>Checked</h2>
+    <div class="checked">
+        <input type="checkbox" id="at">
+        <label for="at">Accept Terms</label>
+    </div>
+
+    <hr>
+
+    <h2>Disable and Enable</h2>
+    <div class="disable-enable">
+        <input type="checkbox" id="at">
+        <label for="at">Accept Terms</label>
+    </div>
+
+    <hr>
+
+    <h2>Required and Optional</h2>
+    <div class="required-optional">
+        <input type="text" required>
+        <input type="text">
+    </div>
+
+    <hr>
+
+    <h2>Empty</h2>
+    <div class="empty"></div>
+    <div class="not-empty">Hello</div>
+
+    <hr>
+
+    <h2>Not()</h2>
+    <div class="not">
+        <p class="one">Apple</p>
+        <p class="special">Banana</p>
+        <p class="three">Grapes</p>
+    </div>
+
+    <hr>
+
+    <h2>Is()</h2>
+    <div class="is">
+        <h1>Heading 1</h1>
+        <h2>Heading 2</h2>
+        <p>Paragraph 1</p>
+    </div>
+    
+</body>
+</html>
